@@ -9,7 +9,7 @@
             <h1 class="hero-title"><span class="hero-title-m">m</span><span class="hero-title-acy">acy</span><span class="hero-title-gray">gray</span></h1>
             <p class="hero-subtitle"><span class="hero-subtitle-25">25<span class="hero-subtitle-th">th</span></span> <span class="hero-subtitle-ann">ANNIVERSARY</span> <span class="hero-subtitle-tour">TOUR</span></p>
             <p class="hero-dates">Brasil  •  Fevereiro e Março  •  2026</p>
-            <a href="#shows" class="cta-primary">Comprar Ingressos</a>
+            <a href="#shows" class="cta-primary">Ingressos</a>
           </div>
         </div>
       </div>
@@ -55,7 +55,7 @@
               </div>
             </div>
             <a :href="show.ticketLink" class="cta-secondary" target="_blank" rel="noopener noreferrer">
-              Comprar Ingressos
+              Ingressos
             </a>
           </article>
         </div>

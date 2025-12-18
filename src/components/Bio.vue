@@ -94,7 +94,7 @@ const milestones = ref([
   },
   {
     id: 6,
-    year: '2025',
+    year: '2026',
     title: 'Futuro Sustentável',
     description: 'Compromisso com eventos carbono neutro e práticas sustentáveis em todas as produções.',
     image: '/images/milestone-6.jpg'

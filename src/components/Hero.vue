@@ -68,7 +68,7 @@ const slides = ref([
   {
     id: 1,
     artist: 'ARTIST NAME',
-    tour: 'World Tour 2025',
+    tour: 'World Tour 2026',
     date: '15 DEZ',
     location: 'São Paulo, SP',
     image: '/images/hero-1.png',

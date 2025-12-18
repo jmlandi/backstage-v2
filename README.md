@@ -97,4 +97,4 @@ All code, comments, variable names, and documentation are written in **English**
 
 ## License
 
-© 2025 Backstage Produtora de Eventos. All rights reserved.
+© 2026 Backstage Produtora de Eventos. All rights reserved.
